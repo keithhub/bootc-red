@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=quay.io/centos-bootc/bootc-image-builder
-bootc_image_builder := "quay.io/centos-bootc/bootc-image-builder:latest@sha256:b928804ca5b4c221d420ce6c41e30874513175031a14da2226ea0f2f33ccf1e5"
+bootc_image_builder := "quay.io/centos-bootc/bootc-image-builder:latest@sha256:eb97e05e9040c3d51feeaafa2588f163b176ce46fdba0b186ee3fc50f6272b76"
 
 build:
     ./build.sh
