@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
 # renovate: datasource=docker depName=quay.io/almalinuxorg/almalinux-bootc
-BASE_IMAGE="${BASE_IMAGE:-quay.io/almalinuxorg/almalinux-bootc:10.3@sha256:5da61e2bcb1d40d05c6fe531899962ff9408e85e5d036ae00ce5e0d3aceb3fc8}"
+BASE_IMAGE="${BASE_IMAGE:-quay.io/almalinuxorg/almalinux-bootc:10.3@sha256:b4d7a7f3d3d7a5f655f6b7b0e699f0cf5a707985c95c74f970ecc3f4c3a7ca3e}"
 IMAGE_NAME="${IMAGE_NAME:-localhost/red}"
 
 ctr=
